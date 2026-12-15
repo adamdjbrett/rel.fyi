@@ -1,0 +1,29 @@
+[[redirects]]
+from = "^/nate/?$"
+to = "https://www.linkedin.com/in/nethanial-belmont-315627233/"
+permanent = true
+
+[[redirects]]
+from = "^/watch/?$"
+to = "https://docs.google.com/forms/d/e/1FAIpQLSf3p8ULB61DXWcd2F2Ux7p2bYJfQ_n10IPBOToSY625u6TMYg/viewform?usp=sf_link"
+permanent = true
+
+[[redirects]]
+from = "^/mtsu/?$"
+to = "https://www.mtsu.edu/program/religious-studies-b-s/"
+permanent = true
+
+[[redirects]]
+from = "^/rr/?$"
+to = "https://readingreligion.org/guidelines/"
+permanent = true
+
+[[redirects]]
+from = "^/mr/?$"
+to = "https://ezproxy.mtsu.edu/login?url=https://browzine.com/libraries/495/journals/35944/issues/6821701"
+permanent = true
+
+[[redirects]]
+from = "^/.*$"
+to = "https://www.mtsu.edu/program/religious-studies-b-s/"
+permanent = true
