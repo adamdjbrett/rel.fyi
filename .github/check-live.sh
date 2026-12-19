@@ -3,7 +3,7 @@ set -euo pipefail
 
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
-site=https://www.rel.fyi
+site=https://rel.fyi
 
 check_url() {
   local url=$1 expected=$2 actual status
@@ -24,7 +24,7 @@ check_url() {
 }
 
 verify() {
-  check_url 'https://rel.fyi/about/?check=deploy' "301 $site/about/?check=deploy" || return 1
+  check_url 'https://www.rel.fyi/about/' "301 $site/about/" || return 1
   check_url "$site/nate" '301 https://www.linkedin.com/in/nethanial-belmont-315627233/' || return 1
   check_url "$site/watch" '301 https://docs.google.com/forms/d/e/1FAIpQLSf3p8ULB61DXWcd2F2Ux7p2bYJfQ_n10IPBOToSY625u6TMYg/viewform?usp=sf_link' || return 1
   check_url "$site/mtsu" '301 https://www.mtsu.edu/program/religious-studies-b-s/' || return 1
